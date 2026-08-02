@@ -126,32 +126,6 @@ Imposter Detection
 
 ---
 
-## 📊 Results
-
-### Mean Face
-
-![Mean Face](images/mean_face.png)
-
----
-
-### Eigenfaces
-
-![Eigenfaces](images/eigenfaces.png)
-
----
-
-### Training Loss
-
-![Training Loss](images/loss_curve.png)
-
----
-
-### Accuracy vs Principal Components
-
-![Accuracy vs k](images/accuracy_vs_k.png)
-
----
-
 The notebook also demonstrates:
 
 - Face Recognition using ANN
