@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Face Recognition Banner" width="100%">
+</p>
+
 # 🎭 Face Recognition using PCA and Artificial Neural Network
 
 A complete implementation of the **Turk & Pentland Eigenfaces algorithm** using **Principal Component Analysis (PCA)** for feature extraction and an **Artificial Neural Network (ANN)** implemented completely from scratch for face classification.
