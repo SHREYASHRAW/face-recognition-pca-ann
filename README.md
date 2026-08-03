@@ -2,9 +2,43 @@
   <img src="assets/banner.png" alt="Face Recognition Banner" width="100%">
 </p>
 
+<p align="center">
+
+<img src="https://img.shields.io/badge/Python-3.11-blue?style=for-the-badge&logo=python">
+
+<img src="https://img.shields.io/badge/NumPy-Scientific_Computing-013243?style=for-the-badge&logo=numpy">
+
+<img src="https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv">
+
+<img src="https://img.shields.io/badge/SciPy-Linear_Algebra-8CAAE6?style=for-the-badge&logo=scipy">
+
+<img src="https://img.shields.io/badge/Matplotlib-Visualization-orange?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Google_Colab-Notebook-F9AB00?style=for-the-badge&logo=googlecolab">
+
+<img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git">
+
+</p>
+
 # Face Recognition using PCA and Artificial Neural Network
 
 A complete implementation of the **Turk & Pentland Eigenfaces algorithm** using **Principal Component Analysis (PCA)** for feature extraction and an **Artificial Neural Network (ANN)** implemented completely from scratch for face classification.
+
+## ⭐ Project Highlights
+
+- Built PCA (Eigenfaces) completely from scratch
+
+- Implemented ANN without TensorFlow or PyTorch
+
+- Achieved high recognition accuracy
+
+- Supports Imposter Detection
+
+- Google Colab compatible
+
+- Well documented
+
+- Beginner friendly implementation
 
 ---
 
@@ -25,16 +59,16 @@ The system performs:
 
 ---
 
-## 🚀 Features
+## ✨ Key Features
 
-- ✅ PCA implemented from scratch
-- ✅ Turk & Pentland Eigenfaces
-- ✅ ANN implemented from scratch
-- ✅ Backpropagation learning
-- ✅ Recognition Accuracy Analysis
-- ✅ Accuracy vs k Analysis
-- ✅ Imposter Detection
-- ✅ Google Colab Compatible
+✅ PCA (Eigenfaces) from Scratch
+✅ ANN using Backpropagation
+✅ Face Recognition
+✅ Imposter Detection
+✅ Accuracy vs Principal Components Analysis
+✅ Mean Face Visualization
+✅ Eigenface Visualization
+✅ Google Colab Ready
 
 ---
 
@@ -66,42 +100,23 @@ Color Format : **Grayscale**
 
 ---
 
-## ⚙ Workflow
+## 🔄 Workflow
 
-```
-Dataset
-      │
-      ▼
-Image Preprocessing
-      │
-      ▼
-Mean Face
-      │
-      ▼
-Mean Normalization
-      │
-      ▼
-Surrogate Covariance Matrix
-      │
-      ▼
-Eigenvalue Decomposition
-      │
-      ▼
-Eigenfaces
-      │
-      ▼
-Face Signatures
-      │
-      ▼
-Artificial Neural Network
-      │
-      ▼
-Face Recognition
-      │
-      ▼
-Imposter Detection
-```
+## 🔄 Workflow
 
+<p align="center">
+  <img src="assets/workflow.png" alt="Project Workflow" width="100%">
+</p>
+
+The workflow begins with image preprocessing, followed by PCA (Eigenfaces) for dimensionality reduction and feature extraction. The projected feature vectors are then used to train an Artificial Neural Network (ANN), which performs face classification and imposter detection.
+
+## 🧠 System Architecture
+
+<p align="center">
+  <img src="assets/architecture.png" alt="System Architecture" width="100%">
+</p>
+
+The system architecture illustrates the complete face recognition pipeline. Input face images are preprocessed before PCA extracts the principal components (Eigenfaces). These feature vectors are then supplied to an Artificial Neural Network trained using backpropagation, producing either a recognized identity or an imposter detection.
 ---
 
 ## 📊 Results
